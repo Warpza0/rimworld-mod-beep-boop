@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef ParentName="AddedBodyPartBase"> <!-- Anima Leg -->
+		<defName>Cyberleg</defName>
+		<label>cybernetic leg</label>
+		<description>An installed advanced cybernetic leg.</description>  
+		<descriptionHyperlinks>
+			<ThingDef>Cyberleg</ThingDef>
+		</descriptionHyperlinks>
+		<labelNoun>an cybernetic leg</labelNoun>
+		<defaultLabelColor>(0, 0.6, 0.4)</defaultLabelColor>
+		<addedPartProps>
+			<solid>true</solid>
+			<partEfficiency>2</partEfficiency>  
+			<betterThanNatural>true</betterThanNatural>
+		</addedPartProps>
+		<stages>  
+			<li>
+				<statOffsets>
+					<CarryingCapacity>30</CarryingCapacity>
+				</statOffsets>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>Cyberleg</spawnThingOnRemoved>
+	</HediffDef>
+	<ThingDef ParentName="BodyPartBionicBase">
+		<defName>Cyberleg</defName>
+		<label>advanced cybernetic leg</label>
+		<description>an advanced cybernetic leg that gives the user enhanced strength and speed</description>  
+		<descriptionHyperlinks>
+			<HediffDef>Cyberleg</HediffDef>
+		</descriptionHyperlinks>
+		<statBases>
+		  <Mass>1.5</Mass>
+		  <MarketValue>5000</MarketValue>
+		   <WorkToMake>3000</WorkToMake>
+		</statBases>
+		<graphicData>
+        	<texPath>Things/Item/Health/HealthItem</texPath>
+        	<color>(0,0,0)</color>
+        	<graphicClass>Graphic_Single</graphicClass>
+        	<drawSize>0.80</drawSize>
+    	</graphicData>
+	</ThingDef>
+
+	<HediffDef ParentName="AddedBodyPartBase"> <!-- Anima Leg -->
+		<defName>Cyberarm</defName>
+		<label>cybernetic arm</label>
+		<description>An installed advanced cybernetic arm.</description>  
+		<descriptionHyperlinks>
+			<ThingDef>Cyberarm</ThingDef>
+		</descriptionHyperlinks>
+		<labelNoun>an cybernetic arm</labelNoun>
+		<defaultLabelColor>(0, 0.6, 0.4)</defaultLabelColor>
+		<addedPartProps>
+			<solid>true</solid>
+			<partEfficiency>2</partEfficiency>  
+			<betterThanNatural>true</betterThanNatural>
+		</addedPartProps>
+		<stages>  
+			<li>
+				<statOffsets>
+					<MeleeCooldownFactor>0.5</MeleeCooldownFactor>
+				</statOffsets>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>Cyberarm</spawnThingOnRemoved>
+	</HediffDef>
+	<ThingDef ParentName="BodyPartBionicBase">
+		<defName>Cyberarm</defName>
+		<label>advanced cybernetic arm</label>
+		<description>an advanced cybernetic arm that gives the user enhanced strength and speed</description>  
+		<descriptionHyperlinks>
+			<HediffDef>Cyberleg</HediffDef>
+		</descriptionHyperlinks>
+		<statBases>
+		  <Mass>1.5</Mass>
+		  <MarketValue>5000</MarketValue>
+		   <WorkToMake>3000</WorkToMake>
+		</statBases>
+		<graphicData>
+        	<texPath>Things/Item/Health/HealthItem</texPath>
+        	<color>(0,0,0)</color>
+        	<graphicClass>Graphic_Single</graphicClass>
+        	<drawSize>0.80</drawSize>
+    	</graphicData>
+	</ThingDef>
+</Defs>

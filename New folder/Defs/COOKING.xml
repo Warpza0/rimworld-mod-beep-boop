@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<RecipeDef>
+		<defName>Cyberleg</defName>
+		<label>Craft Cybernetic Leg</label>
+		<description>Creates a more advanced archotech leg</description>
+		<jobString>Fabrication.</jobString>
+		<workAmount>15000</workAmount>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<workSkill>Crafting</workSkill>
+		<effectWorking>Cook</effectWorking>
+		<soundWorking>Recipe_Machining</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ArchotechLeg</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>300</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Gold</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+    </ingredients>
+    <products>
+      <li>
+        <ThingDef>Cyberleg</ThingDef>
+      </li>
+    </products>
+    <recipeUsers>
+      <li>FabricationBench</li>
+    </recipeUsers>
+    <researchPrerequisite>AdvancedFabrication</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>15</Crafting>
+      <Intellectual>10</Intellectual>
+    </skillRequirements>
+	</RecipeDef>
+
+    <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallCyberleg</defName>
+    <label>install Cyberleg</label>
+    <description>Install a cybernetic leg.</description>
+    <descriptionHyperlinks>
+      <ThingDef>Cyberleg</ThingDef>
+      <HediffDef>Cyberleg</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing cybernetic leg</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Cyberleg</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Cyberleg</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Leg</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Cyberleg</addsHediff>
+  </RecipeDef>
+
+  	<RecipeDef>
+		<defName>Cyberarm</defName>
+		<label>Craft Cybernetic Arm</label>
+		<description>Creates a more advanced archotech arm</description>
+		<jobString>Fabrication.</jobString>
+		<workAmount>15000</workAmount>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<workSkill>Crafting</workSkill>
+		<effectWorking>Cook</effectWorking>
+		<soundWorking>Recipe_Machining</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ArchotechArm</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>300</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Gold</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+    </ingredients>
+    <products>
+      <li>
+        <ThingDef>Cyberarm</ThingDef>
+      </li>
+    </products>
+    <recipeUsers>
+      <li>FabricationBench</li>
+    </recipeUsers>
+    <researchPrerequisite>AdvancedFabrication</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>15</Crafting>
+      <Intellectual>10</Intellectual>
+    </skillRequirements>
+	</RecipeDef>
+
+    <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallCyberArm</defName>
+    <label>install Cyberarm</label>
+    <description>Install a cybernetic arm.</description>
+    <descriptionHyperlinks>
+      <ThingDef>Cyberarm</ThingDef>
+      <HediffDef>Cyberarm</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing cybernetic arm</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Cyberarm</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Cyberarm</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Arm</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>Cyberarm</addsHediff>
+  </RecipeDef>
+</Defs>
