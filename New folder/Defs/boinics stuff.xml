@@ -37,10 +37,17 @@
 		</statBases>
 		<graphicData>
         	<texPath>Things/Item/Health/HealthItem</texPath>
-        	<color>(0,0,0)</color>
+        	<color>(26, 170, 255)</color>
         	<graphicClass>Graphic_Single</graphicClass>
         	<drawSize>0.80</drawSize>
     	</graphicData>
+		<costList>
+		  <Plasteel>150</Plasteel>
+		  <Steel>300</Steel>
+		  <Gold>50</Gold>
+		  <ComponentSpacer>10</ComponentSpacer>
+		  <ArchotechLeg>1</ArchotechLeg>
+		</costList>
 	</ThingDef>
 
 	<HediffDef ParentName="AddedBodyPartBase"> <!-- Anima Leg -->
@@ -60,18 +67,34 @@
 		<stages>  
 			<li>
 				<statOffsets>
-					<MeleeCooldownFactor>0.5</MeleeCooldownFactor>
+					<MeleeCooldownFactor>-1</MeleeCooldownFactor>
 				</statOffsets>
 			</li>
 		</stages>
 		<spawnThingOnRemoved>Cyberarm</spawnThingOnRemoved>
+	<comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>fist</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>24</power>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
 	</HediffDef>
 	<ThingDef ParentName="BodyPartBionicBase">
 		<defName>Cyberarm</defName>
 		<label>advanced cybernetic arm</label>
 		<description>an advanced cybernetic arm that gives the user enhanced strength and speed</description>  
 		<descriptionHyperlinks>
-			<HediffDef>Cyberleg</HediffDef>
+			<HediffDef>Cyberarm</HediffDef>
 		</descriptionHyperlinks>
 		<statBases>
 		  <Mass>1.5</Mass>
@@ -80,9 +103,66 @@
 		</statBases>
 		<graphicData>
         	<texPath>Things/Item/Health/HealthItem</texPath>
-        	<color>(0,0,0)</color>
+        	<color>(26,170,255)</color>
         	<graphicClass>Graphic_Single</graphicClass>
         	<drawSize>0.80</drawSize>
     	</graphicData>
+		<costList>
+		  <Plasteel>150</Plasteel>
+		  <Steel>300</Steel>
+		  <Gold>50</Gold>
+		  <ComponentSpacer>10</ComponentSpacer>
+		  <ArchotechArm>1</ArchotechArm>
+		</costList>
+	</ThingDef>
+
+	<HediffDef ParentName="AddedBodyPartBase"> <!-- Anima Leg -->
+		<defName>Cybereye</defName>
+		<label>cybernetic eye</label>
+		<description>An installed advanced cybernetic eye.</description>  
+		<descriptionHyperlinks>
+			<ThingDef>Cybereye</ThingDef>
+		</descriptionHyperlinks>
+		<labelNoun>an cybernetic eye</labelNoun>
+		<defaultLabelColor>(0, 0.6, 0.4)</defaultLabelColor>
+		<addedPartProps>
+			<solid>true</solid>
+			<partEfficiency>2.5</partEfficiency>  
+			<betterThanNatural>true</betterThanNatural>
+		</addedPartProps>
+		<stages>  
+			<li>
+				<statOffsets>
+					<ShootingAccuracyPawn>4</ShootingAccuracyPawn>
+				</statOffsets>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>Cybereye</spawnThingOnRemoved>
+	</HediffDef>
+	<ThingDef ParentName="BodyPartBionicBase">
+		<defName>Cybereye</defName>
+		<label>advanced cybernetic eye</label>
+		<description>an advanced cybernetic eye that gives the user enhanced strength and speed</description>  
+		<descriptionHyperlinks>
+			<HediffDef>Cybereye</HediffDef>
+		</descriptionHyperlinks>
+		<statBases>
+		  <Mass>1.5</Mass>
+		  <MarketValue>5000</MarketValue>
+		   <WorkToMake>3000</WorkToMake>
+		</statBases>
+		<graphicData>
+        	<texPath>Things/Item/Health/HealthItem</texPath>
+        	<color>(26, 170, 255)</color>
+        	<graphicClass>Graphic_Single</graphicClass>
+        	<drawSize>0.80</drawSize>
+    	</graphicData>
+		<costList>
+		  <Plasteel>150</Plasteel>
+		  <Steel>300</Steel>
+		  <Gold>50</Gold>
+		  <ComponentSpacer>10</ComponentSpacer>
+		  <ArchotechEye>1</ArchotechEye>
+		</costList>
 	</ThingDef>
 </Defs>
